@@ -1,0 +1,15 @@
+{
+  "name": "warrior-2-site-tools",
+  "version": "1.0.0",
+  "description": "Utilities for Warriors site (image resizing helper)",
+  "main": "generate-images.js",
+  "scripts": {
+    "resize-images": "node generate-images.js"
+  },
+  "dependencies": {
+    "sharp": "^0.32.0"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
